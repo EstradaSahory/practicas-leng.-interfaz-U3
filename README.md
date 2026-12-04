@@ -18,13 +18,16 @@ El objetivo de esta unidad es comprender el funcionamiento de los procedimientos
 
 ## Prácticas realizadas
 
+## Prácticas realizadas
+
 | Práctica | Tema | Descripción |
 |---|---|---|
-| [Práctica 1](Practica1.asm) | Llamada a procedimientos | Uso de CALL y RET para ejecutar procedimientos. |
-| [Práctica 2](Practica2.asm) | Llamadas anidadas | Ejecución de procedimientos que llaman a otros procedimientos. |
-| [Práctica 3](Practica3.asm) | Validación de texto | Validación de entradas mediante procedimientos y saltos condicionales. |
-| [Práctica 4](Practica4.asm) | Paso de parámetros mediante la pila | Manejo de PUSH, POP, ESP y EBP para realizar operaciones. |
-| [Práctica 5](Practica5.asm) | Uso de macros | Implementación de macros para mostrar mensajes y realizar multiplicaciones. |
+| [Práctica 1](Practica1%20U3/) | Llamada a procedimientos | Uso de CALL y RET. |
+| [Práctica 2](Practica%202%20U3/) | Llamadas anidadas | Comunicación entre procedimientos. |
+| [Práctica 3](Prcatica%203%20U3/) | Validación de texto | Validación de entradas y saltos condicionales. |
+| [Práctica 4](Practica%204%20U3/) | Paso de parámetros mediante la pila | Manejo de PUSH, POP, ESP y EBP. |
+| [Práctica 5](Practica%205%20%20U3/) | Uso de macros | Implementación de macros con parámetros. |
+
 
 ## Herramientas utilizadas
 
